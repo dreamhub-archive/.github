@@ -10,7 +10,7 @@ simply gone. Each repository carries the source as it was archived, with build
 output and player data excluded, and a README saying what the game actually is.
 
 **Browse any of them with rendered sprite previews, searchable icon states and
-in-page file viewing:** https://archive.atomixentertainment.org
+in-page file viewing:** https://atomixentertainment.org
 
 If a game here is yours and you want credit added — or want it taken down —
 reach out through the site above.
